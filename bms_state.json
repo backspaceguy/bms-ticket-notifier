@@ -2,95 +2,31 @@
   "movies": {
     "ET00526290": {
       "shows": {
-        "PVPZ|41564|20261220|ELITE": {
-          "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
-          "time": "09:40 AM",
-          "date": "20261220",
-          "cat": "ELITE",
-          "price": "508.34",
-          "status": "1"
-        },
-        "PVPZ|41565|20261220|ELITE": {
-          "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
-          "time": "01:05 PM",
-          "date": "20261220",
-          "cat": "ELITE",
-          "price": "508.34",
-          "status": "1"
-        },
-        "PVPZ|41566|20261220|ELITE": {
-          "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
-          "time": "04:30 PM",
-          "date": "20261220",
-          "cat": "ELITE",
-          "price": "508.34",
-          "status": "1"
-        },
-        "PVPZ|41567|20261220|ELITE": {
-          "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
-          "time": "07:45 PM",
-          "date": "20261220",
-          "cat": "ELITE",
-          "price": "508.34",
-          "status": "1"
-        },
-        "PVPZ|41568|20261220|ELITE": {
+        "PVPZ|42716|20261221|ELITE": {
           "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
           "time": "11:00 PM",
-          "date": "20261220",
+          "date": "20261221",
           "cat": "ELITE",
           "price": "508.34",
-          "status": "1"
+          "status": "2"
         },
-        "INPR|69917|20261220|ELITE": {
-          "venue": "INOX: LUXE Phoenix Market City, Velachery",
-          "time": "09:15 AM",
-          "date": "20261220",
-          "cat": "ELITE",
-          "price": "508.00",
-          "status": "1"
-        },
-        "INPR|69918|20261220|ELITE": {
-          "venue": "INOX: LUXE Phoenix Market City, Velachery",
-          "time": "12:45 PM",
-          "date": "20261220",
-          "cat": "ELITE",
-          "price": "508.00",
-          "status": "1"
-        },
-        "INPR|69919|20261220|ELITE": {
-          "venue": "INOX: LUXE Phoenix Market City, Velachery",
-          "time": "04:05 PM",
-          "date": "20261220",
-          "cat": "ELITE",
-          "price": "508.00",
-          "status": "1"
-        },
-        "INPR|69920|20261220|ELITE": {
-          "venue": "INOX: LUXE Phoenix Market City, Velachery",
-          "time": "07:25 PM",
-          "date": "20261220",
-          "cat": "ELITE",
-          "price": "508.34",
-          "status": "1"
-        },
-        "INPR|69921|20261220|ELITE": {
+        "INPR|71198|20261221|ELITE": {
           "venue": "INOX: LUXE Phoenix Market City, Velachery",
           "time": "10:45 PM",
-          "date": "20261220",
+          "date": "20261221",
           "cat": "ELITE",
           "price": "508.34",
-          "status": "1"
+          "status": "2"
         }
       },
       "dates": {
-        "20261220": "BOOKABLE",
-        "20261221": "AVAILABLE",
+        "20261221": "BOOKABLE",
         "20261222": "AVAILABLE",
         "20261223": "AVAILABLE",
         "20261224": "NOT_OPEN",
         "20261225": "NOT_OPEN",
-        "20261226": "NOT_OPEN"
+        "20261226": "NOT_OPEN",
+        "20261227": "NOT_OPEN"
       }
     },
     "ET00526353": {
@@ -132,159 +68,175 @@
     },
     "ET00526306": {
       "shows": {
-        "PVPZ|41300|20261218|ELITE": {
+        "PVPZ|42818|20261221|ELITE": {
           "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
           "time": "11:55 PM",
-          "date": "20261218",
+          "date": "20261221",
           "cat": "ELITE",
           "price": "260.98",
-          "status": "1"
+          "status": "3"
         },
-        "PVPZ|41300|20261218|BUDGET": {
+        "PVPZ|42818|20261221|BUDGET": {
           "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
           "time": "11:55 PM",
-          "date": "20261218",
+          "date": "20261221",
           "cat": "BUDGET",
           "price": "111.74",
-          "status": "1"
+          "status": "3"
         },
-        "PCAN|48539|20261218|PRIME": {
+        "PCAN|50052|20261221|PRIME": {
           "venue": "PVR: VR Chennai, Anna Nagar",
-          "time": "11:35 PM",
-          "date": "20261218",
+          "time": "10:55 PM",
+          "date": "20261221",
           "cat": "PRIME",
           "price": "270.98",
           "status": "1"
         },
-        "PCAN|48539|20261218|CLASSIC": {
+        "PCAN|50052|20261221|CLASSIC": {
           "venue": "PVR: VR Chennai, Anna Nagar",
-          "time": "11:35 PM",
-          "date": "20261218",
+          "time": "10:55 PM",
+          "date": "20261221",
           "cat": "CLASSIC",
           "price": "121.74",
+          "status": "3"
+        },
+        "AGSM|59359|20261221|DIAMOND 3D": {
+          "venue": "AGS Cinemas: Maduravoyal",
+          "time": "10:25 PM",
+          "date": "20261221",
+          "cat": "DIAMOND 3D",
+          "price": "240.00",
+          "status": "3"
+        },
+        "AGSM|59359|20261221|PEARL 3D": {
+          "venue": "AGS Cinemas: Maduravoyal",
+          "time": "10:25 PM",
+          "date": "20261221",
+          "cat": "PEARL 3D",
+          "price": "90.00",
           "status": "1"
         },
-        "INPR|69706|20261218|ELITE": {
+        "INPR|71224|20261221|ELITE": {
           "venue": "INOX: LUXE Phoenix Market City, Velachery",
           "time": "11:20 PM",
-          "date": "20261218",
+          "date": "20261221",
           "cat": "ELITE",
           "price": "260.98",
-          "status": "1"
+          "status": "2"
         },
-        "INPR|69706|20261218|BUDGET": {
+        "INPR|71224|20261221|BUDGET": {
           "venue": "INOX: LUXE Phoenix Market City, Velachery",
           "time": "11:20 PM",
-          "date": "20261218",
+          "date": "20261221",
           "cat": "BUDGET",
           "price": "111.74",
-          "status": "1"
+          "status": "2"
         },
-        "PVSR|29893|20261218|ELITE": {
+        "PVSR|30801|20261221|ELITE": {
           "venue": "PVR: Sathyam, Royapettah",
-          "time": "11:20 PM",
-          "date": "20261218",
+          "time": "10:30 PM",
+          "date": "20261221",
           "cat": "ELITE",
           "price": "270.98",
-          "status": "1"
+          "status": "2"
         },
-        "PVSR|29893|20261218|PREMIUM": {
+        "PVSR|30801|20261221|PREMIUM": {
           "venue": "PVR: Sathyam, Royapettah",
-          "time": "11:20 PM",
-          "date": "20261218",
+          "time": "10:30 PM",
+          "date": "20261221",
           "cat": "PREMIUM",
           "price": "260.00",
-          "status": "0"
+          "status": "3"
         },
-        "PVSR|29893|20261218|ECONOMY": {
+        "PVSR|30801|20261221|ECONOMY": {
           "venue": "PVR: Sathyam, Royapettah",
-          "time": "11:20 PM",
-          "date": "20261218",
+          "time": "10:30 PM",
+          "date": "20261221",
           "cat": "ECONOMY",
           "price": "250.00",
-          "status": "1"
+          "status": "3"
         },
-        "PVSR|29893|20261218|BUDGET": {
+        "PVSR|30801|20261221|BUDGET": {
           "venue": "PVR: Sathyam, Royapettah",
-          "time": "11:20 PM",
-          "date": "20261218",
+          "time": "10:30 PM",
+          "date": "20261221",
           "cat": "BUDGET",
           "price": "121.74",
-          "status": "2"
+          "status": "3"
         },
-        "INTO|93297|20261218|CLUB": {
+        "ACVM|59079|20261221|DIAMOND 3D": {
+          "venue": "AGS Cinemas: Villivakkam",
+          "time": "10:40 PM",
+          "date": "20261221",
+          "cat": "DIAMOND 3D",
+          "price": "240.00",
+          "status": "3"
+        },
+        "ACVM|59079|20261221|PEARL 3D": {
+          "venue": "AGS Cinemas: Villivakkam",
+          "time": "10:40 PM",
+          "date": "20261221",
+          "cat": "PEARL 3D",
+          "price": "90.00",
+          "status": "0"
+        },
+        "INTO|94473|20261221|CLUB": {
           "venue": "INOX: The Marina Mall, OMR",
           "time": "11:45 PM",
-          "date": "20261218",
+          "date": "20261221",
           "cat": "CLUB",
           "price": "270.98",
-          "status": "1"
+          "status": "3"
         },
-        "INTO|93297|20261218|EXECUTIVE": {
+        "INTO|94473|20261221|EXECUTIVE": {
           "venue": "INOX: The Marina Mall, OMR",
           "time": "11:45 PM",
-          "date": "20261218",
+          "date": "20261221",
           "cat": "EXECUTIVE",
           "price": "121.74",
-          "status": "2"
+          "status": "0"
         },
-        "PVES|36556|20261218|ELITE": {
+        "PVES|37804|20261221|ELITE": {
           "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
           "time": "11:15 PM",
-          "date": "20261218",
+          "date": "20261221",
           "cat": "ELITE",
           "price": "260.98",
-          "status": "1"
-        },
-        "PVES|36556|20261218|BUDGET": {
-          "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
-          "time": "11:15 PM",
-          "date": "20261218",
-          "cat": "BUDGET",
-          "price": "111.74",
           "status": "2"
         },
-        "PABC|23421|20261218|PRIME": {
+        "PVES|37804|20261221|BUDGET": {
+          "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+          "time": "11:15 PM",
+          "date": "20261221",
+          "cat": "BUDGET",
+          "price": "111.74",
+          "status": "3"
+        },
+        "PABC|24142|20261221|PRIME": {
           "venue": "PVR: Aerohub, Chennai",
-          "time": "11:45 PM",
-          "date": "20261218",
+          "time": "10:50 PM",
+          "date": "20261221",
           "cat": "PRIME",
           "price": "260.98",
-          "status": "1"
+          "status": "3"
         },
-        "PABC|23421|20261218|CLASSIC": {
+        "PABC|24142|20261221|CLASSIC": {
           "venue": "PVR: Aerohub, Chennai",
-          "time": "11:45 PM",
-          "date": "20261218",
+          "time": "10:50 PM",
+          "date": "20261221",
           "cat": "CLASSIC",
           "price": "111.74",
-          "status": "1"
-        },
-        "DMAC|777|20261218|QUARTZ+3D": {
-          "venue": "Devi Cineplex: Anna Salai, Chennai",
-          "time": "11:05 PM",
-          "date": "20261218",
-          "cat": "QUARTZ+3D",
-          "price": "251.00",
-          "status": "1"
-        },
-        "DMAC|777|20261218|ZIRCON+3D": {
-          "venue": "Devi Cineplex: Anna Salai, Chennai",
-          "time": "11:05 PM",
-          "date": "20261218",
-          "cat": "ZIRCON+3D",
-          "price": "101.74",
-          "status": "3"
+          "status": "0"
         }
       },
       "dates": {
-        "20261218": "BOOKABLE",
-        "20261219": "AVAILABLE",
-        "20261220": "AVAILABLE",
-        "20261221": "AVAILABLE",
+        "20261221": "BOOKABLE",
         "20261222": "AVAILABLE",
         "20261223": "AVAILABLE",
-        "20261224": "NOT_OPEN"
+        "20261224": "NOT_OPEN",
+        "20261225": "NOT_OPEN",
+        "20261226": "NOT_OPEN",
+        "20261227": "NOT_OPEN"
       }
     }
   }
